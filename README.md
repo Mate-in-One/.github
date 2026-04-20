@@ -1,0 +1,2 @@
+# .github
+Chess related tools
